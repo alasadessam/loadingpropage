@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة هبوط احترافية</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">Landing<span>Pro</span></div>
+
+            <nav>
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#features">المميزات</a></li>
+                    <li><a href="#services">الخدمات</a></li>
+                    <li><a href="#testimonials">آراء العملاء</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <button class="dark-toggle" onclick="toggleDarkMode()">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container hero-content">
+            <h1>اصنع حضورك الرقمي باحترافية</h1>
+            <p>صفحة هبوط عصرية تساعدك على عرض خدماتك أو منتجك بطريقة جذابة تزيد من التحويلات.</p>
+            <a href="#contact" class="btn">ابدأ الآن</a>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+        <div class="container">
+            <h2 class="section-title">مميزات الصفحة</h2>
+
+            <div class="features-grid">
+                <div class="feature-box">
+                    <i class="fas fa-bolt"></i>
+                    <h3>سرعة عالية</h3>
+                    <p>تصميم خفيف وسريع التحميل لضمان أفضل تجربة للمستخدم.</p>
+                </div>
+
+                <div class="feature-box">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>متجاوبة</h3>
+                    <p>تعمل بكفاءة على جميع الأجهزة والشاشات.</p>
+                </div>
+
+                <div class="feature-box">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>آمنة</h3>
+                    <p>كود نظيف وآمن بدون أي مكتبات خارجية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">خدماتنا</h2>
+
+            <div class="services-grid">
+                <div class="service-box">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>تصميم مواقع</h3>
+                    <p>نصمم مواقع احترافية تلائم نشاطك التجاري.</p>
+                </div>
+
+                <div class="service-box">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>تسويق رقمي</h3>
+                    <p>نساعدك في الوصول لعملائك بأفضل الطرق.</p>
+                </div>
+
+                <div class="service-box">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>تحسين محركات البحث</h3>
+                    <p>نرفع ظهور موقعك في نتائج البحث.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+        <div class="container">
+            <h2 class="section-title">آراء العملاء</h2>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-box">
+                    <p>“خدمة ممتازة وتصميم احترافي. أنصح الجميع بالتعامل معهم.”</p>
+                    <h4>أحمد</h4>
+                </div>
+
+                <div class="testimonial-box">
+                    <p>“سرعة في الإنجاز وجودة عالية. تجربة رائعة.”</p>
+                    <h4>سارة</h4>
+                </div>
+
+                <div class="testimonial-box">
+                    <p>“فريق محترف ومتعاون. سعيد جدًا بالنتيجة النهائية.”</p>
+                    <h4>محمد</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">تواصل معنا</h2>
+
+            <form class="contact-form">
+                <input type="text" placeholder="الاسم الكامل">
+                <input type="email" placeholder="البريد الإلكتروني">
+                <textarea placeholder="اكتب رسالتك هنا"></textarea>
+                <button class="btn">إرسال</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2024 LandingPro — جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
